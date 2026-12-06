@@ -11,12 +11,12 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+html { font-size: 106.25%; scroll-behavior: smooth; scroll-padding-top: 100px; }
 body {
     margin: 0;
     background: var(--cream);
     color: var(--ink);
-    font: 15px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font: 16px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 a { color: var(--green); text-underline-offset: 4px; }
 a:hover { text-decoration-thickness: 2px; }
@@ -42,7 +42,7 @@ nav a:hover { text-decoration: underline; }
 }
 .site-header nav { font-size: .85rem; gap: 26px; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; text-decoration: none; }
-.brand span { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--green); border-radius: 50%; font: 17px Georgia, serif; }
+.brand span { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--green); border-radius: 50%; font: 18px Georgia, serif; }
 .skip-link { position: absolute; left: 16px; top: -100px; padding: 10px 16px; background: var(--cream); z-index: 2; }
 .skip-link:focus { top: 12px; }
 .home { max-width: 860px; }
@@ -55,9 +55,9 @@ nav a:hover { text-decoration: underline; }
 .about-details { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
 summary { cursor: pointer; color: var(--green); font-weight: 600; }
 .about-details p { margin: 18px 0 0; max-width: 760px; }
-.section-heading { display: flex; align-items: center; justify-content: space-between; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
 .section-heading h2 { margin: 0; font: 2rem Georgia, serif; }
-.section-heading span { font-size: .75rem; color: var(--muted); letter-spacing: .1em; }
+.section-heading span { flex-shrink: 0; font-size: .75rem; color: var(--muted); letter-spacing: .1em; white-space: nowrap; }
 .timeline { list-style: none; padding: 0; margin: 36px 0 64px 20px; border-left: 1px solid var(--line); }
 .timeline-entry { position: relative; padding: 0 0 42px 46px; }
 .timeline-entry:last-child { padding-bottom: 0; }
@@ -67,6 +67,10 @@ summary { cursor: pointer; color: var(--green); font-weight: 600; }
 .timeline h3 a { text-decoration: none; }
 .timeline h3 a:hover { text-decoration: underline; }
 .timeline p { max-width: 680px; color: var(--muted); margin-bottom: 14px; }
+.entry-meta { color: var(--muted); font-size: .85rem; }
+.research-status { color: var(--green); font-size: .85rem; }
+.timeline .research-status { color: var(--green); }
+.research-status strong { font-weight: 600; }
 .project-link { display: inline-flex; gap: 16px; font-size: .8rem; }
 .connect { background: var(--wash); border-top: 1px solid var(--line); padding: 30px 36px; margin-bottom: 64px; }
 .connect h2 { margin-top: 0; }

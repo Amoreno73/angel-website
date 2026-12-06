@@ -20,6 +20,3 @@ Timeline numbers express display order, not project dates. Add verified dates wi
 - `assets/favicon.svg`: cream background with dark green AM initials.
 - `chicago_shootings_heatmap.html`: generated interactive map; maintained independently.
 
-GitHub Pages deployment continues to use the existing workflow. Pushes to `main` publish the repository.
-
-Original template attribution and license are retained in `README.txt` and `LICENSE.txt`.
